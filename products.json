@@ -20,7 +20,7 @@
     },
     {
       "title": "Naija Party Games: free 5-game sample",
-      "text": "5 Nigerian party games you can play from your phone: food clues, charades, sound effects, movie pitch and a states quiz. No printing needed.",
+      "text": "5 Nigerian party games you can play from your phone: food clues, charades, sound effects, movie pitch and a states quiz. No printing needed. Want all 50? The Mega Pack is in the store.",
       "link": "party-games/",
       "button": "See what is inside"
     },
@@ -58,6 +58,35 @@
         [
           "Works on",
           "Phone, laptop and paper"
+        ],
+        [
+          "Delivery",
+          "Instant digital download"
+        ]
+      ]
+    },
+    {
+      "no": "002",
+      "title": "The Naija Party Games Mega Pack",
+      "for": "Hosts of birthdays, family gatherings, church, office and Detty December events",
+      "summary": "50 ready-to-play Naija party games with the questions, answers, scoring and host tips already written.",
+      "price": 2500,
+      "image": "img/02-mega-pack-cover.jpg",
+      "imageAlt": "The Naija Party Games Mega Pack: 50 ready-to-play games on phone screens",
+      "page": "mega-pack/",
+      "buy": "https://selar.com/naija-party-games?add_to_cart=1",
+      "details": [
+        [
+          "Includes",
+          "Phone PDF with 50 games, TV slides for 17 quiz games, scorecard, bingo cards, WhatsApp invitation"
+        ],
+        [
+          "Covers",
+          "Icebreakers, culture and slang, Nollywood, family, church, office, kids, Detty December"
+        ],
+        [
+          "Works on",
+          "Phone, TV and paper"
         ],
         [
           "Delivery",
