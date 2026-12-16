@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop Owner Stock, Sales &amp; Debt Book for Nigerian Shops | Sharp Desk</title>
+<meta name="description" content="Track daily sales, stock, expenses, profit and who owes you in one Google Sheets workbook, plus 16 printable pages. Built for Nigerian shop owners. ₦3,000.">
+<meta property="og:title" content="Shop Owner Stock, Sales &amp; Debt Book">
+<meta property="og:description" content="Daily sales, stock, customer debts and profit in one simple book. Google Sheets plus 16 printable pages.">
+<meta property="og:image" content="https://sharpdeskhq.github.io/shop-book/img/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#24334D;--orange:#F3A43B;--cream:#FFF3E0;--pale:#F4F6F9;--line:#DFE4EC;--grey:#5F6B80}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--navy);background:#fff;line-height:1.55;font-size:16px;padding-bottom:84px}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{background:var(--navy);height:12px;position:relative}.top i{position:absolute;left:20px;top:0;width:64px;height:12px;background:var(--orange)}
+.brand{padding:18px 0;font-weight:700;letter-spacing:2px;font-size:13px}
+.eyebrow{color:#C77A0A;font-weight:700;letter-spacing:2px;font-size:12px;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:clamp(28px,6vw,48px);line-height:1.12;font-weight:800;letter-spacing:-.5px}
+h2{font-size:clamp(24px,4.5vw,34px);line-height:1.15;font-weight:800;letter-spacing:-.3px;margin-bottom:14px}
+p.lead{font-size:18px;color:var(--grey);margin-top:16px;max-width:560px}
+section{padding:54px 0}
+.alt{background:var(--pale)}
+.hero{display:grid;gap:30px;padding:26px 0 54px}
+@media(min-width:820px){.hero{grid-template-columns:1.05fr 1fr;align-items:center}.two{grid-template-columns:1fr 1fr!important}}
+.btn{display:inline-block;background:var(--orange);color:var(--navy);font-weight:700;text-decoration:none;padding:16px 30px;border-radius:12px;font-size:17px;box-shadow:0 6px 0 #C77A0A;transition:transform .1s}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #C77A0A}
+.price{display:flex;align-items:baseline;gap:12px;margin:24px 0 8px;flex-wrap:wrap}.price b{font-size:40px;font-weight:800}.price span{color:var(--grey);font-size:14px}
+.small{font-size:13px;color:var(--grey);margin-top:10px}
+img.shot{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);box-shadow:0 12px 34px rgba(36,51,77,.14);display:block}
+ul.tick{list-style:none;margin-top:16px}ul.tick li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--line)}
+ul.tick li:before{content:"";position:absolute;left:4px;top:17px;width:14px;height:14px;border-radius:50%;background:var(--orange)}
+ul.tick.dark li{border-color:#d4dae4}
+.cards{display:grid;gap:14px;margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}.alt .card{background:#fff}
+.card b{display:block;margin-bottom:4px}.card span{color:var(--grey);font-size:15px}
+.num{color:var(--orange);font-weight:800;font-size:22px;margin-right:6px}
+.two{display:grid;gap:30px;grid-template-columns:1fr;align-items:center}
+.quote{background:var(--navy);color:#fff;border-radius:18px;padding:30px 26px}
+.quote p{font-size:19px;line-height:1.5}.quote small{display:block;margin-top:14px;color:var(--orange);font-weight:600}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:#C77A0A;font-size:22px;line-height:1}details[open] summary:after{content:"–"}
+details p{color:var(--grey);margin-top:10px}
+.cta{background:var(--navy);color:#fff;text-align:center;padding:64px 0}.cta h2{color:#fff}.cta p{color:#cfd6e3;margin-bottom:26px}
+footer{padding:30px 0;font-size:13px;color:var(--grey);text-align:center}footer a{color:var(--navy)}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:10}
+.sticky b{font-size:20px}.sticky small{display:block;color:var(--grey);font-size:12px;line-height:1.2}
+.sticky .btn{padding:12px 22px;font-size:15px;box-shadow:0 4px 0 #C77A0A}
+@media(min-width:820px){.sticky{display:none}body{padding-bottom:0}}
+</style></head>
+<body>
+<div class="top"><i></i></div>
+<div class="wrap">
+<div class="brand"><a href="../" style="text-decoration:none">SHARP DESK</a></div>
+<div class="hero">
+  <div>
+    <div class="eyebrow">For provision stores, boutiques, market traders &amp; online sellers</div>
+    <h1>Stop running your shop from memory</h1>
+    <p class="lead">Know your sales, stock, expenses, profit and who owes you in one simple book. A Google Sheets workbook that adds everything up for you, plus 16 printable pages if you prefer paper.</p>
+    <div class="price"><b>₦3,000</b><span>One-time payment · Digital download · Google Sheets + PDF</span></div>
+    <a class="btn buy" href="https://selar.com/shop-owner-book?add_to_cart=1">Get the Shop Book</a>
+    <p class="small">Instant download after payment. No accounting knowledge needed.</p>
+  </div>
+  <img class="shot" src="img/cover.jpg" alt="Shop Owner Stock, Sales and Debt Book: dashboard and debt book on screen" width="1080" height="1080" loading="lazy">
+</div>
+</div>
+
+<section class="alt"><div class="wrap two">
+  <div>
+    <div class="eyebrow">Who owes you?</div>
+    <h2>See every debt, and chase it in one tap</h2>
+    <p class="lead" style="margin-top:0">Write down the customer, what they took and the date they promised to pay. Balances, status and days overdue update by themselves. Tap Send reminder and WhatsApp opens with the message already written.</p>
+    <ul class="tick"><li>Colours show Paid, Part-paid and Overdue</li><li>Total owed and overdue amount at the top</li><li>Biggest debts listed on your Dashboard</li></ul>
+  </div>
+  <img class="shot" src="img/debt.jpg" alt="Customer Debt Book with Part-paid and Overdue statuses" width="1080" height="1080" loading="lazy">
+</div></section>
+
+<section><div class="wrap two">
+  <img class="shot" src="img/sales.jpg" alt="Daily Sales tab with Cash, Transfer, POS and Credit" width="1080" height="1080" loading="lazy">
+  <div>
+    <div class="eyebrow">Daily sales</div>
+    <h2>Never forget what you sold again</h2>
+    <p class="lead" style="margin-top:0">One row per sale: pick the item, type the quantity, and say how the customer paid. Price and profit fill themselves.</p>
+    <ul class="tick"><li>Stock goes down automatically</li><li>Low stock is flagged before you run out</li><li>Check column catches missing details</li></ul>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap two">
+  <div>
+    <div class="eyebrow">Your profit</div>
+    <h2>Your real profit, after every expense</h2>
+    <p class="lead" style="margin-top:0">Choose any month and see what came in, what went out and what you kept. Your best sellers, slow movers and reorder list sit on the same page.</p>
+  </div>
+  <img class="shot" src="img/profit.jpg" alt="Monthly dashboard showing sales, profit and stock alerts" width="1080" height="1080" loading="lazy">
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">What is inside</div>
+  <h2>A workbook and 16 printable pages</h2>
+  <div class="cards"><div class="card"><b>Daily Sales</b><span>One row per sale. Pick the item, type the quantity, pick how they paid.</span></div><div class="card"><b>Debt Book</b><span>Who owes you, how much, since when and what is overdue.</span></div><div class="card"><b>Stock</b><span>Opening stock, stock sold, stock left and reorder alerts.</span></div><div class="card"><b>Expenses</b><span>Rent, transport, fuel, wages and data in one list.</span></div><div class="card"><b>Suppliers</b><span>What you bought and what you still owe suppliers.</span></div><div class="card"><b>Dashboard</b><span>Sales, profit, debts and stock for any month.</span></div><div class="card"><b>WhatsApp Messages</b><span>9 ready messages for customers and suppliers.</span></div><div class="card"><b>Start Here and Settings</b><span>Simple steps, plus your shop name and dropdown lists.</span></div></div>
+  <img class="shot" style="margin-top:26px" src="img/inside.jpg" alt="Everything in one book: workbook tabs and 16 printable pages" width="1080" height="1080" loading="lazy">
+</div></section>
+
+<section class="alt"><div class="wrap two">
+  <div>
+    <div class="eyebrow">Phone first</div>
+    <h2>Easy on your phone, easy on paper</h2>
+    <p class="lead" style="margin-top:0">Open it in the free Google Sheets app. White cells are for you, grey cells calculate. Prefer a pen? Print the daily sales sheets, debt book pages, stock count, expenses, weekly review and cash-up as many times as you need.</p>
+  </div>
+  <div class="card"><b>An example shop is included</b><span>See Mama Chidi Provision Store with sales, credit customers, expenses and stock already filled in, so you know exactly how to start.</span></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">How it works</div>
+  <h2>Three steps to start</h2>
+  <div class="cards">
+    <div class="card"><b><span class="num">1</span>Set up once</b><span>Type your shop name and list your items with cost price, selling price and stock.</span></div>
+    <div class="card"><b><span class="num">2</span>Record each day</b><span>Add sales, credit customers, new stock and expenses as they happen.</span></div>
+    <div class="card"><b><span class="num">3</span>Check your shop</b><span>Open the Dashboard to see profit, debts and what to restock.</span></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap" style="max-width:760px">
+  <div class="eyebrow">Questions</div>
+  <h2>Before you buy</h2>
+  <details><summary>Do I need to know Excel or Google Sheets?</summary><p>No. You fill the white cells and the grey cells work themselves out. The Start Here tab walks you through it in a few steps, and an example shop is included so you can see how it looks when it is filled in.</p></details><details><summary>Can I use it on my phone?</summary><p>Yes. Open it with the free Google Sheets app. Item, payment and customer cells give you a dropdown, and nothing is frozen or pinned, so the screen stays clear. It also works in Excel on a computer.</p></details><details><summary>What if I do not sell on credit?</summary><p>The Daily Sales, Stock, Expenses and Dashboard tabs work on their own. Leave the Debt Book empty. You still get your sales, profit and stock alerts.</p></details><details><summary>Is there a paper version?</summary><p>Yes. 16 printable pages are included: daily sales sheets, debt book pages, a stock count sheet, restock list, expense pages, a weekly review, a monthly summary, WhatsApp messages and a closing cash-up. Print as many copies as you need.</p></details><details><summary>How does it know my profit?</summary><p>You enter your cost price and selling price once on the Stock tab. Each sale then shows its profit, and the Dashboard takes your expenses off to show your net profit for the month.</p></details><details><summary>Do the reminder messages really send themselves?</summary><p>No. Tap Send reminder beside a customer who owes you and WhatsApp opens with the message and amount already written. You press send.</p></details><details><summary>How do I get it after paying?</summary><p>You get an instant download from Selar: your workbook, an example shop and the printable pages. Questions? Email sharpdeskhq@gmail.com.</p></details>
+</div></section>
+
+<div class="cta"><div class="wrap">
+  <h2>Know your sales, stock, debts and profit</h2>
+  <p>Google Sheets workbook, example shop and 16 printable pages. ₦3,000, instant download.</p>
+  <a class="btn buy" href="https://selar.com/shop-owner-book?add_to_cart=1">Get the Shop Book</a>
+</div></div>
+
+<footer><div class="wrap">© Sharp Desk · <a href="https://selar.com/m/sharpdesk">Store on Selar</a> · <a href="../owe-me/">Free Who Owes Me tracker</a> · <a href="https://selar.com/m/sharpdesk/legal/refunds-policy">Refund policy</a> · <a href="mailto:sharpdeskhq@gmail.com">sharpdeskhq@gmail.com</a></div></footer>
+
+<div class="sticky"><div><b>₦3,000</b><small>Shop Owner Stock, Sales &amp; Debt Book</small></div><a class="btn buy" href="https://selar.com/shop-owner-book?add_to_cart=1">Get the Shop Book</a></div>
+</body></html>
