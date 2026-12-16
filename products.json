@@ -1,98 +1,127 @@
 {
-  "store": {
-    "name": "Sharp Desk",
-    "email": "sharpdeskhq@gmail.com",
-    "selar": "https://selar.com/m/sharpdesk",
-    "refunds": "https://selar.com/m/sharpdesk/legal/refunds-policy"
+ "store": {
+  "name": "Sharp Desk",
+  "email": "sharpdeskhq@gmail.com",
+  "selar": "https://selar.com/m/sharpdesk",
+  "refunds": "https://selar.com/m/sharpdesk/legal/refunds-policy"
+ },
+ "links": {
+  "whatsappChannel": "https://whatsapp.com/channel/0029VbEnCba9hXExxvmUXx3G",
+  "tiktok": "https://www.tiktok.com/@sharpdeskhq",
+  "youtube": "https://youtube.com/@sharpdeskhq",
+  "instagram": "https://www.instagram.com/sharpdeskhq.ng"
+ },
+ "freebies": [
+  {
+   "title": "Who Owes Me? Customer debt tracker",
+   "text": "See who owes your shop money, how much and since when. Excel / Google Sheets tracker plus 12 WhatsApp reminder messages and a printable guide.",
+   "link": "owe-me/",
+   "button": "See what is inside"
   },
-  "links": {
-    "whatsappChannel": "https://whatsapp.com/channel/0029VbEnCba9hXExxvmUXx3G",
-    "tiktok": "https://www.tiktok.com/@sharpdeskhq",
-    "youtube": "https://youtube.com/@sharpdeskhq",
-    "instagram": "https://www.instagram.com/sharpdeskhq.ng"
+  {
+   "title": "Naija Party Games: free 5-game sample",
+   "text": "5 Nigerian party games you can play from your phone: food clues, charades, sound effects, movie pitch and a states quiz. No printing needed. Want all 50? The Mega Pack is in the store.",
+   "link": "party-games/",
+   "button": "See what is inside"
   },
-  "freebies": [
-    {
-      "title": "Who Owes Me? Customer debt tracker",
-      "text": "See who owes your shop money, how much and since when. Excel / Google Sheets tracker plus 12 WhatsApp reminder messages and a printable guide.",
-      "link": "owe-me/",
-      "button": "See what is inside"
-    },
-    {
-      "title": "Naija Party Games: free 5-game sample",
-      "text": "5 Nigerian party games you can play from your phone: food clues, charades, sound effects, movie pitch and a states quiz. No printing needed. Want all 50? The Mega Pack is in the store.",
-      "link": "party-games/",
-      "button": "See what is inside"
-    },
-    {
-      "title": "Quotation form",
-      "text": "Itemised quote with deposit, balance and collection date. Print it or fill it on your phone.",
-      "file": "Sharp_Desk_Free_Quotation_Form.pdf"
-    },
-    {
-      "title": "Measurement form",
-      "text": "Customer measurements with units, fit notes and the date taken, so nothing is guessed at fitting.",
-      "file": "Sharp_Desk_Free_Measurement_Form.pdf"
-    }
-  ],
-  "products": [
-    {
-      "no": "001",
-      "title": "The Bespoke Fashion Business Kit",
-      "for": "Nigerian tailors and designers who sew to order",
-      "summary": "One system for every custom order, from first enquiry to collection day.",
-      "price": 5000,
-      "image": "img/01-cover.jpg",
-      "imageAlt": "The Bespoke Fashion Business Kit: printable quotation, measurement and receipt forms",
-      "page": "kit/",
-      "buy": "https://selar.com/bespoke-fashion-kit?add_to_cart=1",
-      "details": [
-        [
-          "Includes",
-          "8 printable forms and an Excel / Google Sheets tracker"
-        ],
-        [
-          "Covers",
-          "Quotes, deposits, measurements, fittings, balances, delivery"
-        ],
-        [
-          "Works on",
-          "Phone, laptop and paper"
-        ],
-        [
-          "Delivery",
-          "Instant digital download"
-        ]
-      ]
-    },
-    {
-      "no": "002",
-      "title": "The Naija Party Games Mega Pack",
-      "for": "Hosts of birthdays, family gatherings, church, office and Detty December events",
-      "summary": "50 ready-to-play Naija party games with the questions, answers, scoring and host tips already written.",
-      "price": 2500,
-      "image": "img/02-mega-pack-cover.jpg",
-      "imageAlt": "The Naija Party Games Mega Pack: 50 ready-to-play games on phone screens",
-      "page": "mega-pack/",
-      "buy": "https://selar.com/naija-party-games?add_to_cart=1",
-      "details": [
-        [
-          "Includes",
-          "Phone PDF with 50 games, TV slides for 17 quiz games, scorecard, bingo cards, WhatsApp invitation"
-        ],
-        [
-          "Covers",
-          "Icebreakers, culture and slang, Nollywood, family, church, office, kids, Detty December"
-        ],
-        [
-          "Works on",
-          "Phone, TV and paper"
-        ],
-        [
-          "Delivery",
-          "Instant digital download"
-        ]
-      ]
-    }
-  ]
+  {
+   "title": "Quotation form",
+   "text": "Itemised quote with deposit, balance and collection date. Print it or fill it on your phone.",
+   "file": "Sharp_Desk_Free_Quotation_Form.pdf"
+  },
+  {
+   "title": "Measurement form",
+   "text": "Customer measurements with units, fit notes and the date taken, so nothing is guessed at fitting.",
+   "file": "Sharp_Desk_Free_Measurement_Form.pdf"
+  }
+ ],
+ "products": [
+  {
+   "no": "001",
+   "title": "The Bespoke Fashion Business Kit",
+   "for": "Nigerian tailors and designers who sew to order",
+   "summary": "One system for every custom order, from first enquiry to collection day.",
+   "price": 5000,
+   "image": "img/01-cover.jpg",
+   "imageAlt": "The Bespoke Fashion Business Kit: printable quotation, measurement and receipt forms",
+   "page": "kit/",
+   "buy": "https://selar.com/bespoke-fashion-kit?add_to_cart=1",
+   "details": [
+    [
+     "Includes",
+     "8 printable forms and an Excel / Google Sheets tracker"
+    ],
+    [
+     "Covers",
+     "Quotes, deposits, measurements, fittings, balances, delivery"
+    ],
+    [
+     "Works on",
+     "Phone, laptop and paper"
+    ],
+    [
+     "Delivery",
+     "Instant digital download"
+    ]
+   ]
+  },
+  {
+   "no": "002",
+   "title": "The Naija Party Games Mega Pack",
+   "for": "Hosts of birthdays, family gatherings, church, office and Detty December events",
+   "summary": "50 ready-to-play Naija party games with the questions, answers, scoring and host tips already written.",
+   "price": 2500,
+   "image": "img/02-mega-pack-cover.jpg",
+   "imageAlt": "The Naija Party Games Mega Pack: 50 ready-to-play games on phone screens",
+   "page": "mega-pack/",
+   "buy": "https://selar.com/naija-party-games?add_to_cart=1",
+   "details": [
+    [
+     "Includes",
+     "Phone PDF with 50 games, TV slides for 17 quiz games, scorecard, bingo cards, WhatsApp invitation"
+    ],
+    [
+     "Covers",
+     "Icebreakers, culture and slang, Nollywood, family, church, office, kids, Detty December"
+    ],
+    [
+     "Works on",
+     "Phone, TV and paper"
+    ],
+    [
+     "Delivery",
+     "Instant digital download"
+    ]
+   ]
+  },
+  {
+   "no": "003",
+   "title": "Shop Owner Stock, Sales & Debt Book",
+   "for": "Provision stores, boutiques, market traders and online sellers who sell on credit",
+   "summary": "Track daily sales, stock, expenses, profit and who owes you in one Google Sheets workbook, plus 16 printable pages.",
+   "price": 3000,
+   "image": "img/03-shop-book-cover.jpg",
+   "imageAlt": "Shop Owner Stock, Sales and Debt Book on screen",
+   "page": "shop-book/",
+   "buy": "https://selar.com/shop-owner-book?add_to_cart=1",
+   "details": [
+    [
+     "Includes",
+     "Google Sheets workbook with 10 tabs, an example shop and 16 printable pages"
+    ],
+    [
+     "Covers",
+     "Daily sales, customer debts, stock, expenses, suppliers and profit"
+    ],
+    [
+     "Works on",
+     "Phone, computer and paper"
+    ],
+    [
+     "Delivery",
+     "Instant digital download"
+    ]
+   ]
+  }
+ ]
 }
