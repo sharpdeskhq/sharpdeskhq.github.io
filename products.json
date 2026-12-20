@@ -122,6 +122,35 @@
      "Instant digital download"
     ]
    ]
+  },
+  {
+   "no": "004",
+   "title": "Family Game Night Naija",
+   "for": "Parents and children aged 5 to 12",
+   "summary": "30 screen-free family games with clear rules, age adaptations and scoring. Print it, play from your phone or show it on the TV.",
+   "price": 3000,
+   "image": "img/04-family-game-night-cover.jpg",
+   "imageAlt": "Family Game Night Naija: a Nigerian family laughing while playing a game",
+   "page": "family-game-night/",
+   "buy": "https://selar.com/family-game-night?add_to_cart=1",
+   "details": [
+    [
+     "Includes",
+     "Printable A4 book, phone version, TV slides and Family Extras"
+    ],
+    [
+     "Covers",
+     "30 games with age adaptations for 5 to 12, scoring and safety notes"
+    ],
+    [
+     "Works on",
+     "Paper, phone and TV"
+    ],
+    [
+     "Delivery",
+     "Instant digital download"
+    ]
+   ]
   }
  ]
 }
